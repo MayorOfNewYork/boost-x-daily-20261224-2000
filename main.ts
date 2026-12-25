@@ -86,7 +86,7 @@ for (const [index, entry] of posts.entries()) {
   seen.add(normalised);
 }
 
-// --- Everything passed: copy the file verbatim and report ---------------
+// --- Everything passed: copy the validated file verbatim and report ----
 
 try {
   mkdirSync(outputDir, { recursive: true });
